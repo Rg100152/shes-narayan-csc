@@ -66,6 +66,10 @@ python3 -m http.server 8000
 
 Open `http://localhost:8000` in your browser.
 
+## Live Website
+
+🔗 https://rg100152.github.io/shes-narayan-csc/
+
 ## Deploy
 
 This site is a static single-page app. It can be hosted for free on:
