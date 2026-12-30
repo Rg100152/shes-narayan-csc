@@ -19,7 +19,7 @@ Shesh Narayan CSC & Banking Point is a Common Service Center (CSC) that provides
 
 - **Owner:** Shesh Narayan
 - **Contact:** 9336940220
-- **Address:** Rasoolpur, Khuthan to Patti Narendra Road
+- **Address:** Narendrapur
 
 ## Features
 
