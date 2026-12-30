@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Shesh Narayan CSC & Banking Point</title>
+<link rel="icon" href="logo.png">
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; font-family:'Segoe UI', Arial, sans-serif; }
+
+  body {
+    background: linear-gradient(rgba(10,20,45,0.30), rgba(10,20,45,0.40)),
+                url('Back%20ground.png') center/cover no-repeat fixed;
+    background-color:#0d1730;
+    color:#fff;
+    min-height:100vh;
+    padding:20px;
+  }
+
+  header {
+    max-width:1050px;
+    margin:0 auto 30px;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    gap:22px;
+    padding:25px 30px;
+    background:linear-gradient(135deg, rgba(13,23,48,0.92), rgba(30,45,90,0.88));
+    border-radius:18px;
+    border:2px solid #f5a623;
+    box-shadow:0 8px 30px rgba(0,0,0,0.6);
+    flex-wrap:wrap;
+    text-align:center;
+  }
+  header .logo {
+    width:130px; height:130px;
+    border-radius:50%;
+    object-fit:cover;
+    border:4px solid #f5a623;
+    box-shadow:0 0 25px rgba(245,166,35,0.55);
+    background:#fff;
+  }
+  header h1 { font-size:2rem; color:#ffb84d; text-shadow:2px 2px 8px #000; line-height:1.2; }
+  header h1 span { color:#fff; font-size:1.1rem; display:block; margin-top:4px; font-weight:600; }
+  header p { margin-top:10px; opacity:0.95; }
+
+  .container {
+    max-width:1050px;
+    margin:0 auto;
+    display:grid;
+    grid-template-columns:repeat(auto-fit, minmax(200px, 1fr));
+    gap:20px;
+  }
+  .card {
+    display:block;
+    text-decoration:none;
+    color:inherit;
+    cursor:pointer;
+    background:rgba(255,255,255,0.10);
+    border:1px solid rgba(245,166,35,0.45);
+    border-radius:14px;
+    padding:22px 15px;
+    text-align:center;
+    backdrop-filter:blur(8px);
+    transition:0.3s;
+  }
+  .card:hover {
+    background:rgba(245,166,35,0.22);
+    transform:translateY(-6px);
+    box-shadow:0 12px 28px rgba(0,0,0,0.6);
+    border-color:#f5a623;
+  }
+  .card img {
+    width:70px; height:70px;
+    object-fit:contain;
+    margin-bottom:12px;
+    background:#fff;
+    padding:8px;
+    border-radius:12px;
+  }
+  .card .emoji-icon {
+    width:70px; height:70px;
+    margin:0 auto 12px;
+    background:#fff;
+    border-radius:12px;
+    display:flex; align-items:center; justify-content:center;
+    font-size:2rem;
+  }
+  .card h3 { font-size:1.05rem; color:#ffb84d; margin-bottom:5px; }
+  .card small { opacity:0.9; font-size:0.85rem; }
+
+  section {
+    max-width:1050px;
+    margin:40px auto;
+    background:rgba(255,255,255,0.09);
+    padding:28px;
+    border-radius:14px;
+    border:1px solid rgba(245,166,35,0.35);
+    backdrop-filter:blur(6px);
+  }
+  section h2 {
+    margin-bottom:14px;
+    color:#ffb84d;
+    border-left:4px solid #f5a623;
+    padding-left:12px;
+  }
+  section ul { margin-left:22px; line-height:1.9; }
+
+  .contact-info { display:flex; flex-wrap:wrap; gap:18px; margin-top:14px; }
+  .contact-info a {
+    padding:13px 24px;
+    border-radius:9px;
+    text-decoration:none;
+    font-weight:bold;
+    transition:0.3s;
+  }
+  .call { background:#f5a623; color:#0d1730; }
+  .call:hover { background:#e09410; transform:scale(1.05); }
+  .whatsapp { background:#25D366; color:#fff; }
+  .whatsapp:hover { background:#1ebe5b; transform:scale(1.05); }
+
+  .reveal { opacity:0; transform:translateY(30px); transition:opacity .6s ease, transform .6s ease; }
+  .reveal.visible { opacity:1; transform:translateY(0); }
+
+  footer {
+    text-align:center; padding:22px; margin-top:30px;
+    opacity:0.85; font-size:0.9rem;
+    border-top:1px solid rgba(255,255,255,0.15);
+  }
+
+  @media (max-width:600px) {
+    header { padding:20px 15px; }
+    header .logo { width:100px; height:100px; }
+    header h1 { font-size:1.5rem; }
+  }
+</style>
+</head>
+<body>
+
+  <header>
+    <img src="logo.png" alt="Shesh Narayan CSC & Banking Point Logo" class="logo">
+    <div>
+      <h1>Shesh Narayan <span>CSC & Banking Point</span></h1>
+      <p>सभी ऑनलाइन सेवाएं, बैंकिंग सेवाएं और ईंधन सेवा — एक ही जगह</p>
+    </div>
+  </header>
+
+  <div class="container">
+    <a class="card" href="https://myaadhaar.uidai.gov.in/" target="_blank" rel="noopener noreferrer">
+      <img src="service%20icon/my%20adhar%20logo.png" alt="Aadhaar">
+      <h3>Aadhaar Services</h3><small>Update / Download</small>
+    </a>
+    <a class="card" href="https://www.incometax.gov.in/iec/foportal" target="_blank" rel="noopener noreferrer">
+      <img src="service%20icon/pan%20card.png" alt="PAN Card">
+      <h3>PAN Card</h3><small>New / Correction</small>
+    </a>
+    <a class="card" href="https://voters.eci.gov.in" target="_blank" rel="noopener noreferrer">
+      <img src="service%20icon/election%20community.png" alt="Voter ID">
+      <h3>Voter ID / Election</h3><small>नया वोटर कार्ड</small>
+    </a>
+    <a class="card" href="https://eshram.gov.in" target="_blank" rel="noopener noreferrer">
+      <img src="service%20icon/e%20shram.png" alt="e-Shram">
+      <h3>e-Shram Card</h3><small>रजिस्ट्रेशन</small>
+    </a>
+    <a class="card" href="https://www.passportindia.gov.in" target="_blank" rel="noopener noreferrer">
+      <img src="service%20icon/paspoert%20sewa.png" alt="Passport">
+      <h3>Passport Seva</h3><small>Apply / Status</small>
+    </a>
+    <a class="card" href="https://upbhulekh.gov.in" target="_blank" rel="noopener noreferrer">
+      <img src="service%20icon/bhulekh.png" alt="Bhulekh">
+      <h3>भूलेख</h3><small>Land Records</small>
+    </a>
+    <a class="card" href="https://edistrict.up.gov.in" target="_blank" rel="noopener noreferrer">
+      <img src="service%20icon/e%20distic.png" alt="e-District">
+      <h3>e-District</h3><small>सरकारी सेवाएं</small>
+    </a>
+    <a class="card" href="https://www.uppcl.org" target="_blank" rel="noopener noreferrer">
+      <img src="service%20icon/uppcl.png" alt="UPPCL">
+      <h3>बिजली बिल</h3><small>UPPCL Payment</small>
+    </a>
+    <a class="card" href="https://cmkamal.up.gov.in/" target="_blank" rel="noopener noreferrer">
+      <img src="service%20icon/cm%20kamal%20.png" alt="CM Kamal Yojna">
+      <h3>CM Kamal Yojna</h3><small>योजना पोर्टल</small>
+    </a>
+    <a class="card" href="https://www.npci.org.in" target="_blank" rel="noopener noreferrer">
+      <img src="service%20icon/npci.png" alt="Banking">
+      <h3>Banking / Payment</h3><small>AEPS / UPI</small>
+    </a>
+    <a class="card" href="https://vahan.parivahan.gov.in/vahanservice/vahan/ui/statevalidation/homepage.xhtml" target="_blank" rel="noopener noreferrer">
+      <img src="service%20icon/vahan.png" alt="Vahan">
+      <h3>Vahan Service</h3><small>Vehicle Registration</small>
+    </a>
+    <a class="card" href="https://sspy-up.gov.in/HindiPages/index_h.aspx" target="_blank" rel="noopener noreferrer">
+      <img src="service%20icon/up%20pention.png" alt="UP Pension">
+      <h3>UP Pension</h3><small>Samajik Suraksha</small>
+    </a>
+    <a class="card" href="https://www.iloveimg.com/remove-background" target="_blank" rel="noopener noreferrer">
+      <img src="service%20icon/bg%20remove.png" alt="BG Remove">
+      <h3>BG Remove</h3><small>Remove Background</small>
+    </a>
+    <a class="card" href="https://www.ilovepdf.com/" target="_blank" rel="noopener noreferrer">
+      <span class="emoji-icon">📕</span>
+      <h3>iLovePDF</h3><small>PDF Tools</small>
+    </a>
+    <a class="card" href="https://pmkisan.gov.in/" target="_blank" rel="noopener noreferrer">
+      <img src="service%20icon/pm%20kisan.png" alt="PM Kisan">
+      <h3>PM Kisan</h3><small>Farmer Scheme</small>
+    </a>
+  </div>
+
+  <section>
+    <h2>हमारे बारे में</h2>
+    <p>Shesh Narayan CSC & Banking Point ग्रामीण क्षेत्रों में डिजिटल, बैंकिंग और ईंधन सेवाएं उपलब्ध कराता है।</p>
+    <ul>
+      <li>✅ Aadhaar, PAN, Voter ID, Passport सेवाएं</li>
+      <li>✅ भूलेख, e-District, e-Shram सेवाएं</li>
+      <li>✅ UPPCL बिजली बिल भुगतान</li>
+      <li>✅ Banking / AEPS / UPI</li>
+      <li>✅ Petrol Pump सेवा</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>संपर्क करें</h2>
+    <div class="contact-info">
+      <a href="tel:+919336940220" class="call">📞 Call: 9336940220</a>
+      <a href="https://wa.me/919336940220" target="_blank" class="whatsapp">💬 WhatsApp</a>
+    </div>
+    <p style="margin-top:14px;">📍 Address: Rasoolpur, Khuthan to Patti Narendra Road</p>
+    <a href="https://www.google.com/maps/search/Rasoolpur+Khuthan+to+Patti+Narendra+Road" target="_blank" style="display:inline-block;margin-top:10px;color:#ffb84d;">🗺️ View on Map</a>
+  </section>
+
+  <footer>Owner: Shesh Narayan | Contact: 9336940220<br>© 2025 Shesh Narayan CSC & Banking Point | All Rights Reserved</footer>
+
+  <script>
+    const revealObs = new IntersectionObserver((entries) => {
+      entries.forEach((e) => {
+        if (e.isIntersecting) { e.target.classList.add('visible'); revealObs.unobserve(e.target); }
+      });
+    }, { threshold: 0.12 });
+    document.querySelectorAll('.card, section, header').forEach((el) => {
+      el.classList.add('reveal');
+      revealObs.observe(el);
+    });
+  </script>
+
+</body>
+</html>
